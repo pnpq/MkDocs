@@ -1,4 +1,4 @@
-# Engineering Blog
+# Engineering
 
 A collection of engineering knowledge, technical notes, and practical experiments.
 
