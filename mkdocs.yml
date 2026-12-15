@@ -1,5 +1,7 @@
 site_name: Engineering Notes
-site_description: Personal Engineering Notes
+site_url: https://engineering.one-small-step.com/
+site_description: Engineering knowledge, technical notes, and practical experiments.
+site_author: One Small Step
 
 theme:
   name: material
