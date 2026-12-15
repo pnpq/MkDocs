@@ -1,5 +1,4 @@
-
-# Engineering Notes
+# Engineering Blog
 
 A collection of engineering knowledge, technical notes, and practical experiments.
 
